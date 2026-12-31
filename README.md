@@ -4,14 +4,14 @@
 
 Focus on AI agent runtimes, context engineering, and backend systems. · 📍 Guangzhou, China
 
+</div>
+
 <a href="https://ghfind.com/u/cuso41108?ref=badge">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/cuso41108?theme=dark&amp;lang=zh" />
-    <img src="https://ghfind.com/api/card/mini/cuso41108?theme=light&amp;lang=zh" alt="CuSO41108 的 GHFind 评分卡" width="500" />
+    <img src="https://ghfind.com/api/card/mini/cuso41108?theme=light&amp;lang=zh" alt="CuSO41108 的 GHFind 评分卡" width="360" />
   </picture>
 </a>
-
-</div>
 
 ---
 
