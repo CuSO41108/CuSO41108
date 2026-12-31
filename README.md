@@ -15,6 +15,16 @@ Focus on AI agent runtimes, context engineering, and backend systems. · 📍 Gu
 
 ---
 
+#### Selected Open Source Contributions
+
+| Project | Merged pull requests |
+| --- | --- |
+| [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | [Extract list items rendered through Shadow DOM slots](https://github.com/Tencent/BrowserSkill/pull/612) · [Run release checks on Windows](https://github.com/Tencent/BrowserSkill/pull/764) |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | [Preserve pending messages after OpenCode session errors](https://github.com/volcengine/OpenViking/pull/2094) · [Fix authentication links in the Chinese quickstart](https://github.com/volcengine/OpenViking/pull/2152) |
+| [apache/maka](https://github.com/apache/maka) | [Prevent shutdown of a replacement runtime host during upgrades](https://github.com/apache/maka/pull/3602) · [Stabilize MCP refresh tests](https://github.com/apache/maka/pull/3598) |
+
+---
+
 #### Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
